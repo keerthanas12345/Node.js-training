@@ -1,8 +1,8 @@
 let courseList = [
     { id: 1, courseName: "CSE(AIML) ", duration: "4 Years" },
-    { id: 2, courseName: "CSE ", duration: "4 Years" },
+    { id: 2, courseName: "BCA ", duration: "3 Years" },
     { id: 3, courseName: "CSE(DATA SCIENCE)", duration: "4 Years" },
-    { id: 4, courseName: "MECHANICAL ENGINEERING", duration: "4 Years" }
+    { id: 4, courseName: "M com", duration: "2 Years" }
 ];
 
 // GET all courses

@@ -1,8 +1,8 @@
 let studentList = [
-    { id: 1, name: "Ajay kumar", branch: "Computer Science - AIML" },
-    { id: 2, name: "Prajwal ", branch: "Mechanical" },
-    { id: 3, name: "Dhrva" , branch:"CSE(DATA SCIENCE)" },
-    { id: 4, name: "Deekshith N", branch:"CSE(AIML)"}
+    { id: 1, name: "Keerthana", branch: "Computer Science - AIML" },
+    { id: 2, name: "Nancy", branch: "Mechanical" },
+    { id: 3, name: "Pooja" , branch:"CSE(DATA SCIENCE)" },
+    { id: 4, name: "Deeksha", branch:"CSE(AIML)"}
 ];
 
 // GET all students

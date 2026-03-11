@@ -5,7 +5,7 @@ app.use(express.json());
 
 let courses = [
     { id: 1, name: "Computer Science", duration: "4 Years" },
-    { id: 2, name: "Electronics", duration: "4 Years" }
+    { id: 2, name: "CSE-DS", duration: "4 Years" }
 ];
 
 app.get('/courses', (req, res) => {

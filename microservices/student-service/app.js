@@ -4,8 +4,8 @@ const app = express();
 app.use(express.json());
 
 let students = [
-    { id: 1, name: "John Doe", branch: "Computer Science" },
-    { id: 2, name: "Priya", branch: "Mechanical" }
+    { id: 1, name: "Kushal", branch: "Computer Science" },
+    { id: 2, name: "Lavanya", branch: "Mechanical" }
 ];
 
 // GET students
